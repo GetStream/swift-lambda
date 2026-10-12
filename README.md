@@ -1,3 +1,5 @@
+> **This repository is archived and no longer maintained.** For a current alternative, see [swift-aws-lambda-runtime](https://github.com/awslabs/swift-aws-lambda-runtime).
+
 # Swift Lambda λ
 [![GitHub Workflow Status](https://img.shields.io/github/workflow/status/getstream/swift-lambda/Swift)](https://github.com/GetStream/swift-lambda/actions?query=workflow%3ASwift)
 [![License](https://img.shields.io/github/license/getstream/swift-lambda)](/LICENSE)
